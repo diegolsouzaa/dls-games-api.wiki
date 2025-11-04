@@ -1,6 +1,6 @@
-I as a buyer.
-I want to register with DLS Games.
-So I can search and buy games.
+I as a buyer.  
+I want to register with DLS Games.  
+So I can search and buy games.  
 
 Rules
 
