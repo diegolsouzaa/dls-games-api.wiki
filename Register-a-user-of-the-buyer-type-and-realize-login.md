@@ -17,17 +17,22 @@ Rules
 **Scenario: Register buyer sucess**  
   Given that the buyer has the information for registration  
   When insert Name, Email and Password  
-  Then the token must be generated  
+  Then the buyer should be register 
 
 @HighPriority  
 **Scenario: Login byuer sucess**  
- Given that the buyer have a token  
- When the buyer insert Email, Password and token  
+ Given that the buyer has been registered
+ When the buyer insert Email, Password 
  Then the login should be successful  
+ And a token should be return
 
-@HighPriority
-Scenario: It should not login if the token is invalid  
- Given that the buyer have a invalid token
+@HighPriority  
+**Scenario: It should not login if buyer not registered**  
+ Given that the buyer has not registered  
+ When the buyer tries insert email and password in login  
+ Then a message de user not registered should return  
+
+ 
  
 
 
