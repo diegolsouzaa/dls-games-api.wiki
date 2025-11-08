@@ -1,4 +1,4 @@
-# Epic 1: It Should be possible register buyers
+# Epic 3: It Should be possible register buyers
 
 I as a buyer.  
 I want to register with DLS Games.  
