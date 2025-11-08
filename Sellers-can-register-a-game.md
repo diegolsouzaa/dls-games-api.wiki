@@ -1,4 +1,4 @@
-# Epic 1: Sellers can register games  
+# Epic 2: Sellers can register games  
 
 I as a seller.  
 Want to register a game.  
