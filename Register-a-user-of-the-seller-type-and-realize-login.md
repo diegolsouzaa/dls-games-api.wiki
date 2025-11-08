@@ -1,4 +1,4 @@
-# Epic 2: It Should be possible register sellers  
+# Epic 1: It Should be possible register sellers  
 
 I as a seller.  
 I want to register with DLS Games.  
